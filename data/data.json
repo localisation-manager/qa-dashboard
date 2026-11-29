@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T15:55:20.157443+00:00",
+  "generated_at": "2026-11-29T15:57:42.006645+00:00",
   "source": "notion",
   "partner": {
     "total_scenarios": 430,
@@ -3463,12 +3463,12 @@
       {
         "code": "HR",
         "counts": {
-          "Done": 249,
+          "Done": 250,
           "In progress": 0,
           "Blocked": 2,
           "Post-launch": 4,
           "Repeat": 1,
-          "Not started": 174
+          "Not started": 173
         },
         "by_feature": [
           {
@@ -3716,12 +3716,12 @@
           {
             "name": "Settings",
             "counts": {
-              "Done": 51,
+              "Done": 52,
               "In progress": 0,
               "Blocked": 0,
               "Post-launch": 1,
               "Repeat": 0,
-              "Not started": 2
+              "Not started": 1
             }
           },
           {
@@ -3751,12 +3751,12 @@
       {
         "code": "HU",
         "counts": {
-          "Done": 192,
+          "Done": 193,
           "In progress": 0,
           "Blocked": 4,
           "Post-launch": 12,
           "Repeat": 0,
-          "Not started": 222
+          "Not started": 221
         },
         "by_feature": [
           {
@@ -4004,12 +4004,12 @@
           {
             "name": "Settings",
             "counts": {
-              "Done": 38,
+              "Done": 39,
               "In progress": 0,
               "Blocked": 1,
               "Post-launch": 8,
               "Repeat": 0,
-              "Not started": 7
+              "Not started": 6
             }
           },
           {
