@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:57:42.006645+00:00",
+  "generated_at": "2026-11-30T19:53:06.761860+00:00",
   "source": "notion",
   "partner": {
     "total_scenarios": 430,
@@ -2024,11 +2024,11 @@
         "code": "ES",
         "counts": {
           "Done": 390,
-          "In progress": 6,
+          "In progress": 7,
           "Blocked": 23,
           "Post-launch": 0,
           "Repeat": 2,
-          "Not started": 9
+          "Not started": 8
         },
         "by_feature": [
           {
@@ -2277,11 +2277,11 @@
             "name": "Settings",
             "counts": {
               "Done": 52,
-              "In progress": 0,
+              "In progress": 1,
               "Blocked": 0,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 2
+              "Not started": 1
             }
           },
           {
@@ -4903,12 +4903,12 @@
       {
         "code": "KO",
         "counts": {
-          "Done": 242,
+          "Done": 243,
           "In progress": 3,
           "Blocked": 3,
           "Post-launch": 4,
           "Repeat": 1,
-          "Not started": 177
+          "Not started": 176
         },
         "by_feature": [
           {
@@ -5156,12 +5156,12 @@
           {
             "name": "Settings",
             "counts": {
-              "Done": 47,
+              "Done": 48,
               "In progress": 0,
               "Blocked": 0,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 7
+              "Not started": 6
             }
           },
           {
@@ -6343,12 +6343,12 @@
       {
         "code": "PT",
         "counts": {
-          "Done": 217,
+          "Done": 218,
           "In progress": 24,
           "Blocked": 9,
           "Post-launch": 2,
           "Repeat": 1,
-          "Not started": 177
+          "Not started": 176
         },
         "by_feature": [
           {
@@ -6596,12 +6596,12 @@
           {
             "name": "Settings",
             "counts": {
-              "Done": 32,
+              "Done": 33,
               "In progress": 0,
               "Blocked": 1,
               "Post-launch": 1,
               "Repeat": 0,
-              "Not started": 20
+              "Not started": 19
             }
           },
           {
@@ -6920,11 +6920,11 @@
         "code": "RO",
         "counts": {
           "Done": 259,
-          "In progress": 7,
+          "In progress": 8,
           "Blocked": 6,
           "Post-launch": 2,
           "Repeat": 0,
-          "Not started": 156
+          "Not started": 155
         },
         "by_feature": [
           {
@@ -7173,11 +7173,11 @@
             "name": "Settings",
             "counts": {
               "Done": 51,
-              "In progress": 0,
+              "In progress": 1,
               "Blocked": 1,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 2
+              "Not started": 1
             }
           },
           {
