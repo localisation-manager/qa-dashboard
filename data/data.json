@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T19:53:06.761860+00:00",
+  "generated_at": "2026-12-02T03:51:41.440498+00:00",
   "source": "notion",
   "partner": {
     "total_scenarios": 430,
@@ -7,12 +7,12 @@
       {
         "code": "AR",
         "counts": {
-          "Done": 183,
+          "Done": 184,
           "In progress": 5,
           "Blocked": 10,
           "Post-launch": 0,
           "Repeat": 2,
-          "Not started": 230
+          "Not started": 229
         },
         "by_feature": [
           {
@@ -260,12 +260,12 @@
           {
             "name": "Settings",
             "counts": {
-              "Done": 48,
+              "Done": 49,
               "In progress": 0,
               "Blocked": 0,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 6
+              "Not started": 5
             }
           },
           {
@@ -871,12 +871,12 @@
       {
         "code": "DA",
         "counts": {
-          "Done": 161,
+          "Done": 162,
           "In progress": 4,
           "Blocked": 7,
           "Post-launch": 0,
           "Repeat": 0,
-          "Not started": 258
+          "Not started": 257
         },
         "by_feature": [
           {
@@ -1124,12 +1124,12 @@
           {
             "name": "Settings",
             "counts": {
-              "Done": 36,
+              "Done": 37,
               "In progress": 0,
               "Blocked": 0,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 18
+              "Not started": 17
             }
           },
           {
@@ -1159,12 +1159,12 @@
       {
         "code": "DE",
         "counts": {
-          "Done": 226,
+          "Done": 227,
           "In progress": 18,
           "Blocked": 6,
           "Post-launch": 0,
           "Repeat": 0,
-          "Not started": 180
+          "Not started": 179
         },
         "by_feature": [
           {
@@ -1412,12 +1412,12 @@
           {
             "name": "Settings",
             "counts": {
-              "Done": 49,
+              "Done": 50,
               "In progress": 0,
               "Blocked": 0,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 5
+              "Not started": 4
             }
           },
           {
@@ -1447,12 +1447,12 @@
       {
         "code": "EL",
         "counts": {
-          "Done": 119,
+          "Done": 120,
           "In progress": 1,
           "Blocked": 6,
           "Post-launch": 0,
           "Repeat": 1,
-          "Not started": 303
+          "Not started": 302
         },
         "by_feature": [
           {
@@ -1700,12 +1700,12 @@
           {
             "name": "Settings",
             "counts": {
-              "Done": 9,
+              "Done": 10,
               "In progress": 0,
               "Blocked": 1,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 44
+              "Not started": 43
             }
           },
           {
@@ -2023,8 +2023,8 @@
       {
         "code": "ES",
         "counts": {
-          "Done": 390,
-          "In progress": 7,
+          "Done": 391,
+          "In progress": 6,
           "Blocked": 23,
           "Post-launch": 0,
           "Repeat": 2,
@@ -2276,8 +2276,8 @@
           {
             "name": "Settings",
             "counts": {
-              "Done": 52,
-              "In progress": 1,
+              "Done": 53,
+              "In progress": 0,
               "Blocked": 0,
               "Post-launch": 0,
               "Repeat": 0,
@@ -2599,12 +2599,12 @@
       {
         "code": "FI",
         "counts": {
-          "Done": 104,
+          "Done": 105,
           "In progress": 2,
           "Blocked": 6,
           "Post-launch": 0,
           "Repeat": 2,
-          "Not started": 316
+          "Not started": 315
         },
         "by_feature": [
           {
@@ -2852,12 +2852,12 @@
           {
             "name": "Settings",
             "counts": {
-              "Done": 0,
+              "Done": 1,
               "In progress": 0,
               "Blocked": 0,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 54
+              "Not started": 53
             }
           },
           {
@@ -3175,12 +3175,12 @@
       {
         "code": "fr-CA",
         "counts": {
-          "Done": 282,
+          "Done": 283,
           "In progress": 0,
           "Blocked": 5,
           "Post-launch": 6,
           "Repeat": 0,
-          "Not started": 137
+          "Not started": 136
         },
         "by_feature": [
           {
@@ -3428,12 +3428,12 @@
           {
             "name": "Settings",
             "counts": {
-              "Done": 50,
+              "Done": 51,
               "In progress": 0,
               "Blocked": 0,
               "Post-launch": 2,
               "Repeat": 0,
-              "Not started": 2
+              "Not started": 1
             }
           },
           {
@@ -4039,12 +4039,12 @@
       {
         "code": "ID",
         "counts": {
-          "Done": 401,
+          "Done": 402,
           "In progress": 0,
           "Blocked": 13,
           "Post-launch": 0,
           "Repeat": 2,
-          "Not started": 14
+          "Not started": 13
         },
         "by_feature": [
           {
@@ -4292,12 +4292,12 @@
           {
             "name": "Settings",
             "counts": {
-              "Done": 51,
+              "Done": 52,
               "In progress": 0,
               "Blocked": 1,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 2
+              "Not started": 1
             }
           },
           {
@@ -4327,12 +4327,12 @@
       {
         "code": "IT",
         "counts": {
-          "Done": 411,
+          "Done": 412,
           "In progress": 0,
           "Blocked": 18,
           "Post-launch": 0,
           "Repeat": 0,
-          "Not started": 1
+          "Not started": 0
         },
         "by_feature": [
           {
@@ -4580,12 +4580,12 @@
           {
             "name": "Settings",
             "counts": {
-              "Done": 51,
+              "Done": 52,
               "In progress": 0,
               "Blocked": 2,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 1
+              "Not started": 0
             }
           },
           {
@@ -5767,12 +5767,12 @@
       {
         "code": "NL",
         "counts": {
-          "Done": 315,
+          "Done": 316,
           "In progress": 0,
           "Blocked": 9,
           "Post-launch": 0,
           "Repeat": 0,
-          "Not started": 106
+          "Not started": 105
         },
         "by_feature": [
           {
@@ -6020,12 +6020,12 @@
           {
             "name": "Settings",
             "counts": {
-              "Done": 52,
+              "Done": 53,
               "In progress": 0,
               "Blocked": 0,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 2
+              "Not started": 1
             }
           },
           {
@@ -6056,11 +6056,11 @@
         "code": "PL",
         "counts": {
           "Done": 279,
-          "In progress": 3,
+          "In progress": 4,
           "Blocked": 6,
           "Post-launch": 0,
           "Repeat": 0,
-          "Not started": 142
+          "Not started": 141
         },
         "by_feature": [
           {
@@ -6309,11 +6309,11 @@
             "name": "Settings",
             "counts": {
               "Done": 51,
-              "In progress": 0,
+              "In progress": 1,
               "Blocked": 0,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 3
+              "Not started": 2
             }
           },
           {
@@ -6631,12 +6631,12 @@
       {
         "code": "PT-BR",
         "counts": {
-          "Done": 303,
+          "Done": 304,
           "In progress": 12,
           "Blocked": 12,
           "Post-launch": 0,
           "Repeat": 0,
-          "Not started": 103
+          "Not started": 102
         },
         "by_feature": [
           {
@@ -6884,12 +6884,12 @@
           {
             "name": "Settings",
             "counts": {
-              "Done": 52,
+              "Done": 53,
               "In progress": 0,
               "Blocked": 0,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 2
+              "Not started": 1
             }
           },
           {
@@ -6919,8 +6919,8 @@
       {
         "code": "RO",
         "counts": {
-          "Done": 259,
-          "In progress": 8,
+          "Done": 260,
+          "In progress": 7,
           "Blocked": 6,
           "Post-launch": 2,
           "Repeat": 0,
@@ -7172,8 +7172,8 @@
           {
             "name": "Settings",
             "counts": {
-              "Done": 51,
-              "In progress": 1,
+              "Done": 52,
+              "In progress": 0,
               "Blocked": 1,
               "Post-launch": 0,
               "Repeat": 0,
@@ -7207,12 +7207,12 @@
       {
         "code": "RU",
         "counts": {
-          "Done": 166,
+          "Done": 167,
           "In progress": 6,
           "Blocked": 7,
           "Post-launch": 0,
           "Repeat": 0,
-          "Not started": 251
+          "Not started": 250
         },
         "by_feature": [
           {
@@ -7460,12 +7460,12 @@
           {
             "name": "Settings",
             "counts": {
-              "Done": 46,
+              "Done": 47,
               "In progress": 0,
               "Blocked": 1,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 7
+              "Not started": 6
             }
           },
           {
@@ -7495,12 +7495,12 @@
       {
         "code": "sq-AL",
         "counts": {
-          "Done": 253,
+          "Done": 254,
           "In progress": 0,
           "Blocked": 11,
           "Post-launch": 1,
           "Repeat": 0,
-          "Not started": 165
+          "Not started": 164
         },
         "by_feature": [
           {
@@ -7748,12 +7748,12 @@
           {
             "name": "Settings",
             "counts": {
-              "Done": 53,
+              "Done": 54,
               "In progress": 0,
               "Blocked": 0,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 1
+              "Not started": 0
             }
           },
           {
@@ -7783,12 +7783,12 @@
       {
         "code": "sr-Latn",
         "counts": {
-          "Done": 288,
+          "Done": 289,
           "In progress": 0,
           "Blocked": 10,
           "Post-launch": 6,
           "Repeat": 1,
-          "Not started": 125
+          "Not started": 124
         },
         "by_feature": [
           {
@@ -8036,12 +8036,12 @@
           {
             "name": "Settings",
             "counts": {
-              "Done": 51,
+              "Done": 52,
               "In progress": 0,
               "Blocked": 0,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 3
+              "Not started": 2
             }
           },
           {
@@ -8071,12 +8071,12 @@
       {
         "code": "SV",
         "counts": {
-          "Done": 211,
+          "Done": 212,
           "In progress": 1,
           "Blocked": 6,
           "Post-launch": 0,
           "Repeat": 0,
-          "Not started": 212
+          "Not started": 211
         },
         "by_feature": [
           {
@@ -8324,12 +8324,12 @@
           {
             "name": "Settings",
             "counts": {
-              "Done": 50,
+              "Done": 51,
               "In progress": 0,
               "Blocked": 1,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 3
+              "Not started": 2
             }
           },
           {
@@ -8647,12 +8647,12 @@
       {
         "code": "TR",
         "counts": {
-          "Done": 270,
+          "Done": 271,
           "In progress": 5,
           "Blocked": 16,
           "Post-launch": 5,
           "Repeat": 0,
-          "Not started": 134
+          "Not started": 133
         },
         "by_feature": [
           {
@@ -8900,12 +8900,12 @@
           {
             "name": "Settings",
             "counts": {
-              "Done": 51,
+              "Done": 52,
               "In progress": 1,
               "Blocked": 0,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 2
+              "Not started": 1
             }
           },
           {
@@ -8936,11 +8936,11 @@
         "code": "UK",
         "counts": {
           "Done": 328,
-          "In progress": 0,
+          "In progress": 1,
           "Blocked": 11,
           "Post-launch": 6,
           "Repeat": 2,
-          "Not started": 83
+          "Not started": 82
         },
         "by_feature": [
           {
@@ -9189,11 +9189,11 @@
             "name": "Settings",
             "counts": {
               "Done": 51,
-              "In progress": 0,
+              "In progress": 1,
               "Blocked": 1,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 2
+              "Not started": 1
             }
           },
           {
@@ -9223,12 +9223,12 @@
       {
         "code": "VI",
         "counts": {
-          "Done": 307,
+          "Done": 308,
           "In progress": 8,
           "Blocked": 13,
           "Post-launch": 0,
           "Repeat": 0,
-          "Not started": 102
+          "Not started": 101
         },
         "by_feature": [
           {
@@ -9476,12 +9476,12 @@
           {
             "name": "Settings",
             "counts": {
-              "Done": 49,
+              "Done": 50,
               "In progress": 0,
               "Blocked": 0,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 5
+              "Not started": 4
             }
           },
           {
@@ -9511,12 +9511,12 @@
       {
         "code": "zh-CN",
         "counts": {
-          "Done": 401,
+          "Done": 402,
           "In progress": 0,
           "Blocked": 28,
           "Post-launch": 0,
           "Repeat": 0,
-          "Not started": 1
+          "Not started": 0
         },
         "by_feature": [
           {
@@ -9764,12 +9764,12 @@
           {
             "name": "Settings",
             "counts": {
-              "Done": 51,
+              "Done": 52,
               "In progress": 0,
               "Blocked": 2,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 1
+              "Not started": 0
             }
           },
           {
@@ -9799,12 +9799,12 @@
       {
         "code": "zh-HK",
         "counts": {
-          "Done": 280,
+          "Done": 281,
           "In progress": 1,
           "Blocked": 16,
           "Post-launch": 0,
           "Repeat": 1,
-          "Not started": 132
+          "Not started": 131
         },
         "by_feature": [
           {
@@ -10052,12 +10052,12 @@
           {
             "name": "Settings",
             "counts": {
-              "Done": 48,
+              "Done": 49,
               "In progress": 1,
               "Blocked": 0,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 5
+              "Not started": 4
             }
           },
           {
