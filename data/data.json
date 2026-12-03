@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T03:51:41.440498+00:00",
+  "generated_at": "2026-12-03T08:34:51.353565+00:00",
   "source": "notion",
   "partner": {
     "total_scenarios": 430,
@@ -2311,12 +2311,12 @@
       {
         "code": "es-MX",
         "counts": {
-          "Done": 334,
+          "Done": 335,
           "In progress": 0,
           "Blocked": 11,
           "Post-launch": 4,
           "Repeat": 2,
-          "Not started": 79
+          "Not started": 78
         },
         "by_feature": [
           {
@@ -2564,12 +2564,12 @@
           {
             "name": "Settings",
             "counts": {
-              "Done": 51,
+              "Done": 52,
               "In progress": 0,
               "Blocked": 1,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 2
+              "Not started": 1
             }
           },
           {
@@ -6055,8 +6055,8 @@
       {
         "code": "PL",
         "counts": {
-          "Done": 279,
-          "In progress": 4,
+          "Done": 280,
+          "In progress": 3,
           "Blocked": 6,
           "Post-launch": 0,
           "Repeat": 0,
@@ -6308,8 +6308,8 @@
           {
             "name": "Settings",
             "counts": {
-              "Done": 51,
-              "In progress": 1,
+              "Done": 52,
+              "In progress": 0,
               "Blocked": 0,
               "Post-launch": 0,
               "Repeat": 0,
@@ -8359,12 +8359,12 @@
       {
         "code": "TH",
         "counts": {
-          "Done": 158,
+          "Done": 159,
           "In progress": 0,
           "Blocked": 10,
           "Post-launch": 0,
           "Repeat": 1,
-          "Not started": 261
+          "Not started": 260
         },
         "by_feature": [
           {
@@ -8612,12 +8612,12 @@
           {
             "name": "Settings",
             "counts": {
-              "Done": 38,
+              "Done": 39,
               "In progress": 0,
               "Blocked": 1,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 15
+              "Not started": 14
             }
           },
           {
