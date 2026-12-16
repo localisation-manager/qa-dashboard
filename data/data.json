@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T02:44:40.629289+00:00",
+  "generated_at": "2026-12-16T17:44:14.647845+00:00",
   "source": "notion",
   "partner": {
-    "total_scenarios": 429,
+    "total_scenarios": 430,
     "languages": [
       {
         "code": "AR",
@@ -12,9 +12,20 @@
           "Blocked": 10,
           "Post-launch": 0,
           "Repeat": 2,
-          "Not started": 229
+          "Not started": 230
         },
         "by_feature": [
+          {
+            "name": "(No feature)",
+            "counts": {
+              "Done": 0,
+              "In progress": 0,
+              "Blocked": 0,
+              "Post-launch": 0,
+              "Repeat": 0,
+              "Not started": 1
+            }
+          },
           {
             "name": "AI Concierge",
             "counts": {
@@ -300,9 +311,20 @@
           "Blocked": 13,
           "Post-launch": 0,
           "Repeat": 0,
-          "Not started": 66
+          "Not started": 67
         },
         "by_feature": [
+          {
+            "name": "(No feature)",
+            "counts": {
+              "Done": 0,
+              "In progress": 0,
+              "Blocked": 0,
+              "Post-launch": 0,
+              "Repeat": 0,
+              "Not started": 1
+            }
+          },
           {
             "name": "AI Concierge",
             "counts": {
@@ -588,9 +610,20 @@
           "Blocked": 4,
           "Post-launch": 0,
           "Repeat": 0,
-          "Not started": 224
+          "Not started": 225
         },
         "by_feature": [
+          {
+            "name": "(No feature)",
+            "counts": {
+              "Done": 0,
+              "In progress": 0,
+              "Blocked": 0,
+              "Post-launch": 0,
+              "Repeat": 0,
+              "Not started": 1
+            }
+          },
           {
             "name": "AI Concierge",
             "counts": {
@@ -876,9 +909,20 @@
           "Blocked": 7,
           "Post-launch": 0,
           "Repeat": 0,
-          "Not started": 256
+          "Not started": 257
         },
         "by_feature": [
+          {
+            "name": "(No feature)",
+            "counts": {
+              "Done": 0,
+              "In progress": 0,
+              "Blocked": 0,
+              "Post-launch": 0,
+              "Repeat": 0,
+              "Not started": 1
+            }
+          },
           {
             "name": "AI Concierge",
             "counts": {
@@ -1164,9 +1208,20 @@
           "Blocked": 6,
           "Post-launch": 0,
           "Repeat": 0,
-          "Not started": 178
+          "Not started": 179
         },
         "by_feature": [
+          {
+            "name": "(No feature)",
+            "counts": {
+              "Done": 0,
+              "In progress": 0,
+              "Blocked": 0,
+              "Post-launch": 0,
+              "Repeat": 0,
+              "Not started": 1
+            }
+          },
           {
             "name": "AI Concierge",
             "counts": {
@@ -1452,9 +1507,20 @@
           "Blocked": 6,
           "Post-launch": 0,
           "Repeat": 1,
-          "Not started": 301
+          "Not started": 302
         },
         "by_feature": [
+          {
+            "name": "(No feature)",
+            "counts": {
+              "Done": 0,
+              "In progress": 0,
+              "Blocked": 0,
+              "Post-launch": 0,
+              "Repeat": 0,
+              "Not started": 1
+            }
+          },
           {
             "name": "AI Concierge",
             "counts": {
@@ -1740,9 +1806,20 @@
           "Blocked": 0,
           "Post-launch": 0,
           "Repeat": 0,
-          "Not started": 428
+          "Not started": 429
         },
         "by_feature": [
+          {
+            "name": "(No feature)",
+            "counts": {
+              "Done": 0,
+              "In progress": 0,
+              "Blocked": 0,
+              "Post-launch": 0,
+              "Repeat": 0,
+              "Not started": 1
+            }
+          },
           {
             "name": "AI Concierge",
             "counts": {
@@ -2028,9 +2105,20 @@
           "Blocked": 23,
           "Post-launch": 0,
           "Repeat": 2,
-          "Not started": 8
+          "Not started": 9
         },
         "by_feature": [
+          {
+            "name": "(No feature)",
+            "counts": {
+              "Done": 0,
+              "In progress": 0,
+              "Blocked": 0,
+              "Post-launch": 0,
+              "Repeat": 0,
+              "Not started": 1
+            }
+          },
           {
             "name": "AI Concierge",
             "counts": {
@@ -2316,9 +2404,20 @@
           "Blocked": 11,
           "Post-launch": 4,
           "Repeat": 2,
-          "Not started": 78
+          "Not started": 79
         },
         "by_feature": [
+          {
+            "name": "(No feature)",
+            "counts": {
+              "Done": 0,
+              "In progress": 0,
+              "Blocked": 0,
+              "Post-launch": 0,
+              "Repeat": 0,
+              "Not started": 1
+            }
+          },
           {
             "name": "AI Concierge",
             "counts": {
@@ -2604,9 +2703,20 @@
           "Blocked": 6,
           "Post-launch": 0,
           "Repeat": 2,
-          "Not started": 315
+          "Not started": 316
         },
         "by_feature": [
+          {
+            "name": "(No feature)",
+            "counts": {
+              "Done": 0,
+              "In progress": 0,
+              "Blocked": 0,
+              "Post-launch": 0,
+              "Repeat": 0,
+              "Not started": 1
+            }
+          },
           {
             "name": "AI Concierge",
             "counts": {
@@ -2892,9 +3002,20 @@
           "Blocked": 17,
           "Post-launch": 0,
           "Repeat": 0,
-          "Not started": 1
+          "Not started": 2
         },
         "by_feature": [
+          {
+            "name": "(No feature)",
+            "counts": {
+              "Done": 0,
+              "In progress": 0,
+              "Blocked": 0,
+              "Post-launch": 0,
+              "Repeat": 0,
+              "Not started": 1
+            }
+          },
           {
             "name": "AI Concierge",
             "counts": {
@@ -3180,9 +3301,20 @@
           "Blocked": 5,
           "Post-launch": 6,
           "Repeat": 0,
-          "Not started": 136
+          "Not started": 137
         },
         "by_feature": [
+          {
+            "name": "(No feature)",
+            "counts": {
+              "Done": 0,
+              "In progress": 0,
+              "Blocked": 0,
+              "Post-launch": 0,
+              "Repeat": 0,
+              "Not started": 1
+            }
+          },
           {
             "name": "AI Concierge",
             "counts": {
@@ -3468,9 +3600,20 @@
           "Blocked": 2,
           "Post-launch": 4,
           "Repeat": 1,
-          "Not started": 172
+          "Not started": 173
         },
         "by_feature": [
+          {
+            "name": "(No feature)",
+            "counts": {
+              "Done": 0,
+              "In progress": 0,
+              "Blocked": 0,
+              "Post-launch": 0,
+              "Repeat": 0,
+              "Not started": 1
+            }
+          },
           {
             "name": "AI Concierge",
             "counts": {
@@ -3756,9 +3899,20 @@
           "Blocked": 4,
           "Post-launch": 12,
           "Repeat": 0,
-          "Not started": 220
+          "Not started": 221
         },
         "by_feature": [
+          {
+            "name": "(No feature)",
+            "counts": {
+              "Done": 0,
+              "In progress": 0,
+              "Blocked": 0,
+              "Post-launch": 0,
+              "Repeat": 0,
+              "Not started": 1
+            }
+          },
           {
             "name": "AI Concierge",
             "counts": {
@@ -4044,9 +4198,20 @@
           "Blocked": 13,
           "Post-launch": 0,
           "Repeat": 2,
-          "Not started": 13
+          "Not started": 14
         },
         "by_feature": [
+          {
+            "name": "(No feature)",
+            "counts": {
+              "Done": 0,
+              "In progress": 0,
+              "Blocked": 0,
+              "Post-launch": 0,
+              "Repeat": 0,
+              "Not started": 1
+            }
+          },
           {
             "name": "AI Concierge",
             "counts": {
@@ -4332,9 +4497,20 @@
           "Blocked": 18,
           "Post-launch": 0,
           "Repeat": 0,
-          "Not started": 0
+          "Not started": 1
         },
         "by_feature": [
+          {
+            "name": "(No feature)",
+            "counts": {
+              "Done": 0,
+              "In progress": 0,
+              "Blocked": 0,
+              "Post-launch": 0,
+              "Repeat": 0,
+              "Not started": 1
+            }
+          },
           {
             "name": "AI Concierge",
             "counts": {
@@ -4620,9 +4796,20 @@
           "Blocked": 15,
           "Post-launch": 0,
           "Repeat": 0,
-          "Not started": 0
+          "Not started": 1
         },
         "by_feature": [
+          {
+            "name": "(No feature)",
+            "counts": {
+              "Done": 0,
+              "In progress": 0,
+              "Blocked": 0,
+              "Post-launch": 0,
+              "Repeat": 0,
+              "Not started": 1
+            }
+          },
           {
             "name": "AI Concierge",
             "counts": {
@@ -4908,9 +5095,20 @@
           "Blocked": 3,
           "Post-launch": 4,
           "Repeat": 1,
-          "Not started": 176
+          "Not started": 177
         },
         "by_feature": [
+          {
+            "name": "(No feature)",
+            "counts": {
+              "Done": 0,
+              "In progress": 0,
+              "Blocked": 0,
+              "Post-launch": 0,
+              "Repeat": 0,
+              "Not started": 1
+            }
+          },
           {
             "name": "AI Concierge",
             "counts": {
@@ -5191,7 +5389,7 @@
       {
         "code": "MS",
         "counts": {
-          "Done": 304,
+          "Done": 305,
           "In progress": 1,
           "Blocked": 7,
           "Post-launch": 0,
@@ -5199,6 +5397,17 @@
           "Not started": 117
         },
         "by_feature": [
+          {
+            "name": "(No feature)",
+            "counts": {
+              "Done": 0,
+              "In progress": 0,
+              "Blocked": 0,
+              "Post-launch": 0,
+              "Repeat": 0,
+              "Not started": 1
+            }
+          },
           {
             "name": "AI Concierge",
             "counts": {
@@ -5389,12 +5598,12 @@
           {
             "name": "Payments",
             "counts": {
-              "Done": 8,
+              "Done": 9,
               "In progress": 0,
               "Blocked": 0,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 1
+              "Not started": 0
             }
           },
           {
@@ -5484,9 +5693,20 @@
           "Blocked": 9,
           "Post-launch": 0,
           "Repeat": 1,
-          "Not started": 294
+          "Not started": 295
         },
         "by_feature": [
+          {
+            "name": "(No feature)",
+            "counts": {
+              "Done": 0,
+              "In progress": 0,
+              "Blocked": 0,
+              "Post-launch": 0,
+              "Repeat": 0,
+              "Not started": 1
+            }
+          },
           {
             "name": "AI Concierge",
             "counts": {
@@ -5767,23 +5987,34 @@
       {
         "code": "NL",
         "counts": {
-          "Done": 315,
+          "Done": 321,
           "In progress": 0,
-          "Blocked": 9,
+          "Blocked": 8,
           "Post-launch": 0,
           "Repeat": 0,
-          "Not started": 105
+          "Not started": 101
         },
         "by_feature": [
           {
-            "name": "AI Concierge",
+            "name": "(No feature)",
             "counts": {
-              "Done": 6,
+              "Done": 0,
               "In progress": 0,
               "Blocked": 0,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 4
+              "Not started": 1
+            }
+          },
+          {
+            "name": "AI Concierge",
+            "counts": {
+              "Done": 10,
+              "In progress": 0,
+              "Blocked": 0,
+              "Post-launch": 0,
+              "Repeat": 0,
+              "Not started": 0
             }
           },
           {
@@ -5811,9 +6042,9 @@
           {
             "name": "Automations",
             "counts": {
-              "Done": 17,
+              "Done": 18,
               "In progress": 0,
-              "Blocked": 1,
+              "Blocked": 0,
               "Post-launch": 0,
               "Repeat": 0,
               "Not started": 0
@@ -5833,12 +6064,12 @@
           {
             "name": "Calendar",
             "counts": {
-              "Done": 18,
+              "Done": 19,
               "In progress": 0,
               "Blocked": 0,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 1
+              "Not started": 0
             }
           },
           {
@@ -6060,9 +6291,20 @@
           "Blocked": 6,
           "Post-launch": 0,
           "Repeat": 0,
-          "Not started": 141
+          "Not started": 142
         },
         "by_feature": [
+          {
+            "name": "(No feature)",
+            "counts": {
+              "Done": 0,
+              "In progress": 0,
+              "Blocked": 0,
+              "Post-launch": 0,
+              "Repeat": 0,
+              "Not started": 1
+            }
+          },
           {
             "name": "AI Concierge",
             "counts": {
@@ -6348,9 +6590,20 @@
           "Blocked": 9,
           "Post-launch": 2,
           "Repeat": 1,
-          "Not started": 176
+          "Not started": 177
         },
         "by_feature": [
+          {
+            "name": "(No feature)",
+            "counts": {
+              "Done": 0,
+              "In progress": 0,
+              "Blocked": 0,
+              "Post-launch": 0,
+              "Repeat": 0,
+              "Not started": 1
+            }
+          },
           {
             "name": "AI Concierge",
             "counts": {
@@ -6636,9 +6889,20 @@
           "Blocked": 12,
           "Post-launch": 0,
           "Repeat": 0,
-          "Not started": 102
+          "Not started": 103
         },
         "by_feature": [
+          {
+            "name": "(No feature)",
+            "counts": {
+              "Done": 0,
+              "In progress": 0,
+              "Blocked": 0,
+              "Post-launch": 0,
+              "Repeat": 0,
+              "Not started": 1
+            }
+          },
           {
             "name": "AI Concierge",
             "counts": {
@@ -6924,9 +7188,20 @@
           "Blocked": 6,
           "Post-launch": 2,
           "Repeat": 0,
-          "Not started": 154
+          "Not started": 155
         },
         "by_feature": [
+          {
+            "name": "(No feature)",
+            "counts": {
+              "Done": 0,
+              "In progress": 0,
+              "Blocked": 0,
+              "Post-launch": 0,
+              "Repeat": 0,
+              "Not started": 1
+            }
+          },
           {
             "name": "AI Concierge",
             "counts": {
@@ -7212,9 +7487,20 @@
           "Blocked": 7,
           "Post-launch": 0,
           "Repeat": 0,
-          "Not started": 249
+          "Not started": 250
         },
         "by_feature": [
+          {
+            "name": "(No feature)",
+            "counts": {
+              "Done": 0,
+              "In progress": 0,
+              "Blocked": 0,
+              "Post-launch": 0,
+              "Repeat": 0,
+              "Not started": 1
+            }
+          },
           {
             "name": "AI Concierge",
             "counts": {
@@ -7500,9 +7786,20 @@
           "Blocked": 11,
           "Post-launch": 1,
           "Repeat": 0,
-          "Not started": 164
+          "Not started": 165
         },
         "by_feature": [
+          {
+            "name": "(No feature)",
+            "counts": {
+              "Done": 0,
+              "In progress": 0,
+              "Blocked": 0,
+              "Post-launch": 0,
+              "Repeat": 0,
+              "Not started": 1
+            }
+          },
           {
             "name": "AI Concierge",
             "counts": {
@@ -7788,9 +8085,20 @@
           "Blocked": 10,
           "Post-launch": 6,
           "Repeat": 1,
-          "Not started": 124
+          "Not started": 125
         },
         "by_feature": [
+          {
+            "name": "(No feature)",
+            "counts": {
+              "Done": 0,
+              "In progress": 0,
+              "Blocked": 0,
+              "Post-launch": 0,
+              "Repeat": 0,
+              "Not started": 1
+            }
+          },
           {
             "name": "AI Concierge",
             "counts": {
@@ -8076,9 +8384,20 @@
           "Blocked": 6,
           "Post-launch": 0,
           "Repeat": 0,
-          "Not started": 211
+          "Not started": 212
         },
         "by_feature": [
+          {
+            "name": "(No feature)",
+            "counts": {
+              "Done": 0,
+              "In progress": 0,
+              "Blocked": 0,
+              "Post-launch": 0,
+              "Repeat": 0,
+              "Not started": 1
+            }
+          },
           {
             "name": "AI Concierge",
             "counts": {
@@ -8364,9 +8683,20 @@
           "Blocked": 10,
           "Post-launch": 0,
           "Repeat": 1,
-          "Not started": 259
+          "Not started": 260
         },
         "by_feature": [
+          {
+            "name": "(No feature)",
+            "counts": {
+              "Done": 0,
+              "In progress": 0,
+              "Blocked": 0,
+              "Post-launch": 0,
+              "Repeat": 0,
+              "Not started": 1
+            }
+          },
           {
             "name": "AI Concierge",
             "counts": {
@@ -8652,9 +8982,20 @@
           "Blocked": 16,
           "Post-launch": 5,
           "Repeat": 0,
-          "Not started": 133
+          "Not started": 134
         },
         "by_feature": [
+          {
+            "name": "(No feature)",
+            "counts": {
+              "Done": 0,
+              "In progress": 0,
+              "Blocked": 0,
+              "Post-launch": 0,
+              "Repeat": 0,
+              "Not started": 1
+            }
+          },
           {
             "name": "AI Concierge",
             "counts": {
@@ -8940,9 +9281,20 @@
           "Blocked": 11,
           "Post-launch": 6,
           "Repeat": 2,
-          "Not started": 82
+          "Not started": 83
         },
         "by_feature": [
+          {
+            "name": "(No feature)",
+            "counts": {
+              "Done": 0,
+              "In progress": 0,
+              "Blocked": 0,
+              "Post-launch": 0,
+              "Repeat": 0,
+              "Not started": 1
+            }
+          },
           {
             "name": "AI Concierge",
             "counts": {
@@ -9228,9 +9580,20 @@
           "Blocked": 13,
           "Post-launch": 0,
           "Repeat": 0,
-          "Not started": 101
+          "Not started": 102
         },
         "by_feature": [
+          {
+            "name": "(No feature)",
+            "counts": {
+              "Done": 0,
+              "In progress": 0,
+              "Blocked": 0,
+              "Post-launch": 0,
+              "Repeat": 0,
+              "Not started": 1
+            }
+          },
           {
             "name": "AI Concierge",
             "counts": {
@@ -9516,9 +9879,20 @@
           "Blocked": 28,
           "Post-launch": 0,
           "Repeat": 0,
-          "Not started": 0
+          "Not started": 1
         },
         "by_feature": [
+          {
+            "name": "(No feature)",
+            "counts": {
+              "Done": 0,
+              "In progress": 0,
+              "Blocked": 0,
+              "Post-launch": 0,
+              "Repeat": 0,
+              "Not started": 1
+            }
+          },
           {
             "name": "AI Concierge",
             "counts": {
@@ -9804,9 +10178,20 @@
           "Blocked": 16,
           "Post-launch": 0,
           "Repeat": 1,
-          "Not started": 131
+          "Not started": 132
         },
         "by_feature": [
+          {
+            "name": "(No feature)",
+            "counts": {
+              "Done": 0,
+              "In progress": 0,
+              "Blocked": 0,
+              "Post-launch": 0,
+              "Repeat": 0,
+              "Not started": 1
+            }
+          },
           {
             "name": "AI Concierge",
             "counts": {
