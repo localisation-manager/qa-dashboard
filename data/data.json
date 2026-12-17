@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:44:14.647845+00:00",
+  "generated_at": "2026-12-17T13:56:16.471077+00:00",
   "source": "notion",
   "partner": {
     "total_scenarios": 430,
@@ -4193,12 +4193,12 @@
       {
         "code": "ID",
         "counts": {
-          "Done": 401,
-          "In progress": 0,
+          "Done": 405,
+          "In progress": 11,
           "Blocked": 13,
           "Post-launch": 0,
-          "Repeat": 2,
-          "Not started": 14
+          "Repeat": 0,
+          "Not started": 1
         },
         "by_feature": [
           {
@@ -4216,11 +4216,11 @@
             "name": "AI Concierge",
             "counts": {
               "Done": 6,
-              "In progress": 0,
+              "In progress": 4,
               "Blocked": 0,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 4
+              "Not started": 0
             }
           },
           {
@@ -4270,12 +4270,12 @@
           {
             "name": "Calendar",
             "counts": {
-              "Done": 18,
+              "Done": 19,
               "In progress": 0,
               "Blocked": 0,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 1
+              "Not started": 0
             }
           },
           {
@@ -4337,11 +4337,11 @@
             "name": "Fresha Connect",
             "counts": {
               "Done": 8,
-              "In progress": 0,
+              "In progress": 3,
               "Blocked": 0,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 3
+              "Not started": 0
             }
           },
           {
@@ -4370,11 +4370,11 @@
             "name": "Marketing",
             "counts": {
               "Done": 35,
-              "In progress": 0,
+              "In progress": 3,
               "Blocked": 0,
               "Post-launch": 0,
-              "Repeat": 2,
-              "Not started": 1
+              "Repeat": 0,
+              "Not started": 0
             }
           },
           {
@@ -4391,23 +4391,23 @@
           {
             "name": "Online booking",
             "counts": {
-              "Done": 9,
+              "Done": 11,
               "In progress": 0,
               "Blocked": 0,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 2
+              "Not started": 0
             }
           },
           {
             "name": "Payments",
             "counts": {
               "Done": 8,
-              "In progress": 0,
+              "In progress": 1,
               "Blocked": 0,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 1
+              "Not started": 0
             }
           },
           {
@@ -4457,12 +4457,12 @@
           {
             "name": "Settings",
             "counts": {
-              "Done": 52,
+              "Done": 53,
               "In progress": 0,
               "Blocked": 1,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 1
+              "Not started": 0
             }
           },
           {
