@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T16:30:35.723075+00:00",
+  "generated_at": "2026-12-22T14:44:47.419856+00:00",
   "source": "notion",
   "partner": {
     "total_scenarios": 430,
@@ -13808,11 +13808,11 @@
         "code": "IT",
         "counts": {
           "Done": 80,
-          "In progress": 0,
+          "In progress": 1,
           "Blocked": 0,
           "Post-launch": 0,
           "Repeat": 0,
-          "Not started": 8
+          "Not started": 7
         },
         "by_feature": [
           {
@@ -14017,11 +14017,11 @@
             "name": "Wallet",
             "counts": {
               "Done": 4,
-              "In progress": 0,
+              "In progress": 1,
               "Blocked": 0,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 1
+              "Not started": 0
             }
           }
         ]
