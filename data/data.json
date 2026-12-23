@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:44:47.419856+00:00",
+  "generated_at": "2026-12-23T14:34:58.382119+00:00",
   "source": "notion",
   "partner": {
     "total_scenarios": 430,
@@ -13807,8 +13807,8 @@
       {
         "code": "IT",
         "counts": {
-          "Done": 80,
-          "In progress": 1,
+          "Done": 81,
+          "In progress": 0,
           "Blocked": 0,
           "Post-launch": 0,
           "Repeat": 0,
@@ -14016,8 +14016,8 @@
           {
             "name": "Wallet",
             "counts": {
-              "Done": 4,
-              "In progress": 1,
+              "Done": 5,
+              "In progress": 0,
               "Blocked": 0,
               "Post-launch": 0,
               "Repeat": 0,
