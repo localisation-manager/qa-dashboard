@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T14:34:58.382119+00:00",
+  "generated_at": "2026-12-24T14:35:00.804877+00:00",
   "source": "notion",
   "partner": {
     "total_scenarios": 430,
@@ -4193,8 +4193,8 @@
       {
         "code": "ID",
         "counts": {
-          "Done": 405,
-          "In progress": 11,
+          "Done": 410,
+          "In progress": 6,
           "Blocked": 13,
           "Post-launch": 0,
           "Repeat": 0,
@@ -4215,8 +4215,8 @@
           {
             "name": "AI Concierge",
             "counts": {
-              "Done": 6,
-              "In progress": 4,
+              "Done": 8,
+              "In progress": 2,
               "Blocked": 0,
               "Post-launch": 0,
               "Repeat": 0,
@@ -4369,8 +4369,8 @@
           {
             "name": "Marketing",
             "counts": {
-              "Done": 35,
-              "In progress": 3,
+              "Done": 38,
+              "In progress": 0,
               "Blocked": 0,
               "Post-launch": 0,
               "Repeat": 0,
