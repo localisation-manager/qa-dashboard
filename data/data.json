@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T14:09:27.349075+00:00",
+  "generated_at": "2026-12-28T17:26:52.723516+00:00",
   "source": "notion",
   "partner": {
     "total_scenarios": 430,
@@ -7183,12 +7183,12 @@
       {
         "code": "RO",
         "counts": {
-          "Done": 260,
-          "In progress": 7,
-          "Blocked": 6,
+          "Done": 271,
+          "In progress": 4,
+          "Blocked": 7,
           "Post-launch": 2,
           "Repeat": 0,
-          "Not started": 155
+          "Not started": 146
         },
         "by_feature": [
           {
@@ -7206,11 +7206,11 @@
             "name": "AI Concierge",
             "counts": {
               "Done": 0,
-              "In progress": 0,
+              "In progress": 1,
               "Blocked": 0,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 10
+              "Not started": 9
             }
           },
           {
@@ -7294,11 +7294,11 @@
             "name": "Clients",
             "counts": {
               "Done": 21,
-              "In progress": 0,
+              "In progress": 1,
               "Blocked": 0,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 1
+              "Not started": 0
             }
           },
           {
@@ -7326,12 +7326,12 @@
           {
             "name": "Fresha Connect",
             "counts": {
-              "Done": 8,
+              "Done": 11,
               "In progress": 0,
               "Blocked": 0,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 3
+              "Not started": 0
             }
           },
           {
@@ -7458,12 +7458,12 @@
           {
             "name": "Team",
             "counts": {
-              "Done": 6,
-              "In progress": 5,
-              "Blocked": 0,
+              "Done": 14,
+              "In progress": 0,
+              "Blocked": 1,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 5
+              "Not started": 1
             }
           },
           {
