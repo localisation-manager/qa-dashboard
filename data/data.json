@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T17:26:52.723516+00:00",
+  "generated_at": "2026-12-29T15:33:42.237777+00:00",
   "source": "notion",
   "partner": {
     "total_scenarios": 430,
@@ -7183,12 +7183,12 @@
       {
         "code": "RO",
         "counts": {
-          "Done": 271,
+          "Done": 274,
           "In progress": 4,
           "Blocked": 7,
           "Post-launch": 2,
           "Repeat": 0,
-          "Not started": 146
+          "Not started": 143
         },
         "by_feature": [
           {
@@ -7205,12 +7205,12 @@
           {
             "name": "AI Concierge",
             "counts": {
-              "Done": 0,
+              "Done": 3,
               "In progress": 1,
               "Blocked": 0,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 9
+              "Not started": 6
             }
           },
           {
@@ -9575,12 +9575,12 @@
       {
         "code": "VI",
         "counts": {
-          "Done": 307,
-          "In progress": 8,
+          "Done": 317,
+          "In progress": 4,
           "Blocked": 13,
           "Post-launch": 0,
           "Repeat": 0,
-          "Not started": 102
+          "Not started": 96
         },
         "by_feature": [
           {
@@ -9773,12 +9773,12 @@
           {
             "name": "Online booking",
             "counts": {
-              "Done": 9,
+              "Done": 11,
               "In progress": 0,
               "Blocked": 0,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 2
+              "Not started": 0
             }
           },
           {
@@ -9828,8 +9828,8 @@
           {
             "name": "Sales",
             "counts": {
-              "Done": 15,
-              "In progress": 7,
+              "Done": 19,
+              "In progress": 3,
               "Blocked": 0,
               "Post-launch": 0,
               "Repeat": 0,
@@ -9839,12 +9839,12 @@
           {
             "name": "Settings",
             "counts": {
-              "Done": 50,
+              "Done": 54,
               "In progress": 0,
               "Blocked": 0,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 4
+              "Not started": 0
             }
           },
           {
