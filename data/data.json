@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T14:50:19.339685+00:00",
+  "generated_at": "2026-12-31T15:00:25.202888+00:00",
   "source": "notion",
   "partner": {
     "total_scenarios": 430,
@@ -2699,11 +2699,11 @@
         "code": "FI",
         "counts": {
           "Done": 105,
-          "In progress": 1,
+          "In progress": 2,
           "Blocked": 6,
           "Post-launch": 0,
           "Repeat": 2,
-          "Not started": 316
+          "Not started": 315
         },
         "by_feature": [
           {
@@ -2798,11 +2798,11 @@
             "name": "Client Loyalty",
             "counts": {
               "Done": 0,
-              "In progress": 0,
+              "In progress": 1,
               "Blocked": 1,
               "Post-launch": 0,
               "Repeat": 0,
-              "Not started": 28
+              "Not started": 27
             }
           },
           {
